@@ -1,0 +1,63 @@
+@import url("design-system.css");
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+}
+
+form {
+    padding: 32px;
+}
+
+h2 {
+    margin: 0 0 24px;
+    color: var(--text);
+    font-size: 1.5rem;
+    font-weight: 850;
+    text-align: center;
+}
+
+.orologio-box {
+    margin-bottom: 24px;
+    padding: 18px;
+    background: var(--primary-soft);
+    border: 1px solid rgba(36, 84, 166, 0.18);
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.data-testo {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+#orologio {
+    margin: 4px 0 0;
+    color: var(--primary);
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 2.35rem;
+    font-variant-numeric: tabular-nums;
+    font-weight: 900;
+}
+
+select {
+    margin-bottom: 20px;
+}
+
+.btn-reset {
+    flex: 1;
+    background-color: transparent;
+    color: var(--danger);
+    border: 1px solid var(--danger);
+    padding: 12px;
+    border-radius: var(--radius);
+    cursor: pointer;
+}

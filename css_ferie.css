@@ -1,0 +1,43 @@
+@import url("design-system.css");
+
+body {
+    padding: 42px 0;
+}
+
+.container {
+    width: min(100% - 40px, 560px);
+}
+
+form {
+    padding: 32px;
+}
+
+h2 {
+    margin: 0 0 26px;
+    color: var(--text);
+    font-size: 1.55rem;
+    font-weight: 850;
+}
+
+.grid-date {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+select,
+input[type="date"],
+textarea {
+    margin-bottom: 18px;
+}
+
+@media (max-width: 560px) {
+    form {
+        padding: 26px 20px;
+    }
+
+    .grid-date {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}

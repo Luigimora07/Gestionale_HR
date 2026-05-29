@@ -1,0 +1,65 @@
+@import url("design-system.css");
+
+body {
+    padding: 36px 0;
+}
+
+.container-report {
+    width: min(100% - 40px, 960px);
+    margin: 20px auto;
+    padding: 30px;
+    overflow-x: auto;
+}
+
+h1 {
+    width: min(100% - 40px, 960px);
+    margin: 0 auto 12px;
+    color: var(--text);
+    font-size: 1.85rem;
+    font-weight: 850;
+}
+
+.info-dipendente {
+    width: min(100% - 40px, 960px);
+    margin: 0 auto 18px;
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+    padding: 15px;
+    border-radius: var(--radius);
+    display: flex;
+    justify-content: space-between;
+}
+
+.Approvata { background: var(--success-soft); color: var(--success); }
+.Rifiutata { background: var(--danger-soft); color: var(--danger); }
+.In-attesa { background: var(--warning-soft); color: var(--warning); }
+
+.no-print {
+    width: min(100% - 40px, 960px);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+}
+
+.firme-area {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.firma {
+    border-top: 1px solid #333;
+    width: 200px;
+    text-align: center;
+    padding-top: 8px;
+    font-size: 0.9em;
+}
+
+/* STAMPA */
+@media print {
+    body { background: white; padding: 0; }
+    .no-print { display: none; }
+    .container-report { box-shadow: none; border: none; width: 100%; }
+}

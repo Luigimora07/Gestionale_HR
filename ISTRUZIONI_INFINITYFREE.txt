@@ -1,0 +1,49 @@
+ISTRUZIONI PER USARE IL DATABASE SU INFINITYFREE
+
+1. Entra nel pannello di InfinityFree.
+2. Vai su Control Panel e apri MySQL Databases.
+3. Crea un nuovo database, per esempio gestionale_hr.
+4. InfinityFree ti dara' questi dati:
+   - MySQL Host Name
+   - MySQL Database Name
+   - MySQL User Name
+   - MySQL Password
+
+5. Apri il file db_config.php e metti:
+   $usa_infinityfree = true;
+
+6. Sostituisci i valori di esempio:
+   $host = 'sqlXXX.infinityfree.com';
+   $db   = 'if0_XXXXXXX_gestionale_hr';
+   $user = 'if0_XXXXXXX';
+   $pass = 'PASSWORD_DATABASE';
+
+7. Apri phpMyAdmin dal pannello InfinityFree.
+8. Seleziona il database creato.
+9. Importa il file database.txt.
+
+10. Per usare la registrazione con Google:
+   - crea un OAuth Client ID su Google Cloud Console
+   - aggiungi il dominio del sito tra le origini autorizzate
+   - inserisci il Client ID nel file google_config.php
+
+ACCOUNT ADMIN DI PROVA
+
+Email: admin@vires.it
+Codice identificativo: ADM001
+Password: password
+
+FLUSSO DEL SITO
+
+index.php
+  - mostra la pagina iniziale di login
+
+login.php
+  - controlla codice identificativo, email e password
+  - consente anche accesso/registrazione con Google se google_config.php e' configurato
+  - se il ruolo e' admin apre hr-gestionale.php
+  - se il ruolo e' dipendente apre dashboard_dipendente.php
+
+registrazione.php
+  - crea un nuovo utente con ruolo dipendente
+  - dopo la registrazione torna alla pagina login.php
